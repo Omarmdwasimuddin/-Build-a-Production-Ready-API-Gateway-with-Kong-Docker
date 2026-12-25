@@ -16,7 +16,7 @@ nx g @nx/nest:app user-service
 ---
 
 #### `user-service/src/app/app.controller.ts`
-```bash
+```ts
 import { Controller, Get } from '@nestjs/common';
 
 @Controller('users')
@@ -35,7 +35,7 @@ export class AppController {
 
 
 #### `user-service/src/main.ts`
-```bash
+```ts
 /**
  * This is not a production server yet!
  * This is only a minimal backend to get started.
