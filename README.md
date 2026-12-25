@@ -145,6 +145,7 @@ docker ps
 ```bash
 nx serve user-service
 ```
-<img width="410" height="532" alt="image" src="https://github.com/user-attachments/assets/743e2dda-9a51-49f9-8eac-c63a71f50a40" />
+<img width="429" height="514" alt="image" src="https://github.com/user-attachments/assets/727264e8-25fb-4367-b3c5-8aa7a426649f" />
+
 
 ---
