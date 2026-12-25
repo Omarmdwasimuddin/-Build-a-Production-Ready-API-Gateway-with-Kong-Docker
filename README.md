@@ -85,7 +85,7 @@ services:
 ```
 ---
 
-#### file banaw---> `docker.compose.yml`
+#### file banaw---> `docker-compose.yml`
 ```ts
 version: "3.9"
 
