@@ -132,3 +132,16 @@ services:
 ---
 
 
+####
+```bash
+wsl -d Ubuntu
+```
+```bash
+docker compose up -d
+```
+```bash
+nx serve user-service
+```
+<img width="410" height="532" alt="image" src="https://github.com/user-attachments/assets/743e2dda-9a51-49f9-8eac-c63a71f50a40" />
+
+---
