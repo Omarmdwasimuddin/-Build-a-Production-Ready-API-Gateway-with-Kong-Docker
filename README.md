@@ -61,7 +61,7 @@ bootstrap();
 ---
 
 
-#### root e folder banaw---> kong/kong.yml
+#### root e folder banaw---> `kong/kong.yml`
 ```ts
 _format_version: "3.0"
 
@@ -82,5 +82,51 @@ services:
         paths:
           - /api/users  
         strip_path: false
+```
+---
+
+#### file banaw---> `docker.compose.yml`
+```ts
+version: "3.9"
+
+services:
+
+  kong:
+
+    image: kong:3.8
+
+    container_name: kong
+
+    restart: unless-stopped
+
+    environment:
+
+      KONG_DATABASE: "off"
+
+      KONG_DECLARATIVE_CONFIG: /kong/declarative/kong.yml
+
+      KONG_PROXY_ACCESS_LOG: /dev/stdout
+
+      KONG_ADMIN_ACCESS_LOG: /dev/stdout
+
+      KONG_PROXY_ERROR_LOG: /dev/stderr
+
+      KONG_ADMIN_ERROR_LOG: /dev/stderr
+
+      KONG_ADMIN_LISTEN: 0.0.0.0:8001
+
+    ports:
+
+      - "8000:8000"
+
+      - "8001:8001"
+
+    volumes:
+
+      - ./kong/kong.yml:/kong/declarative/kong.yml
+
+    extra_hosts:
+
+      - "host.docker.internal:host-gateway"
 ```
 ---
