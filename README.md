@@ -219,6 +219,8 @@ curl http://localhost:8000/api/users
 
 <img width="429" height="514" alt="Kong load balancing output" src="https://github.com/user-attachments/assets/727264e8-25fb-4367-b3c5-8aa7a426649f" />
 
+<img width="422" height="329" alt="image" src="https://github.com/user-attachments/assets/6d9e9290-36ab-4a30-a30c-9bfc7a0027c4" />
+
 ---
 
 ## ৯. সমস্যা হলে
