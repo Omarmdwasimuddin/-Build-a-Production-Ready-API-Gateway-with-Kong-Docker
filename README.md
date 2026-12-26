@@ -254,13 +254,3 @@ curl http://localhost:8000/api/users
 3. `kong.yml`-এ upstream, service ও route লিখলাম
 4. Docker Compose দিয়ে Kong চালালাম
 5. `:8000`-এ request পাঠিয়ে load balancing যাচাই করলাম
-
-
-####
-```bash
-wsl -d Ubuntu
-```
-```bash
-docker compose down
-```
----
