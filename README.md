@@ -258,6 +258,9 @@ curl http://localhost:8000/api/users
 
 ####
 ```bash
+wsl -d Ubuntu
+```
+```bash
 docker compose down
 ```
 ---
